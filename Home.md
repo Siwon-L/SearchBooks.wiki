@@ -19,7 +19,7 @@
 - `ReactorKit`
 
 ## 학습 내용
-- [Thread Safe]()
+- [Thread Safe](https://siwon-code.tistory.com/34)
 - [Swift Concurrency]()
 - [ReactorKit]()
 
