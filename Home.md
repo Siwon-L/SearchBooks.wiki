@@ -20,7 +20,7 @@
 
 ## 학습 내용
 - [Thread Safe](https://siwon-code.tistory.com/34)
-- [Swift Concurrency]()
+- [Swift Concurrency](https://siwon-code.tistory.com/36)
 - [ReactorKit]()
 
 ## Trouble Shooting
