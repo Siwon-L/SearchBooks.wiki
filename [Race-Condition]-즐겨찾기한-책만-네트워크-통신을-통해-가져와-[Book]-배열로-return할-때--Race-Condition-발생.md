@@ -35,4 +35,4 @@ Race Condition을 해결하기 위해선 DispatchSemaphore, Custom Serial Queue,
 ![](https://i.imgur.com/N4nHmQQ.gif)
 
 따로 Race Condition 처리 없이 원하는 결과를 얻을 수 있었다. 그래도 깔끔해 보이는 코드는 Rx를 이용한 코드인 것 같다.
-하지만, Swift Concurrency 따끈한 신기술이고, 다양한 장점도 많으니 위 코드로 확정!
+하지만, Swift Concurrency 따끈한 신기술이고, 다양한 [장점](https://siwon-code.tistory.com/36)도 많으니 위 코드로 확정!
