@@ -8,7 +8,6 @@
 
 ## Architecture
 - Clean Architecture
-- MVVM-C
 - Flux
 
 ## 기술 및 라이브러리
